@@ -1,12 +1,12 @@
 {
   "title": "Recent Months",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-28",
+  "prepared_date": "2026-11-29",
   "footer": [
-    "Total songs: 82",
+    "Total songs: 84",
     "Bold titles: every all-time play of the song happened within this report's months (i.e., new to the congregation)."
   ],
-  "count": 82,
+  "count": 84,
   "rows": [
     {
       "title": "Washed",
@@ -721,6 +721,18 @@
       "last_scheduled": "2026-08-16"
     },
     {
+      "title": "King Of Kings",
+      "all_time": 13,
+      "Jun": 0,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 1,
+      "total": 1,
+      "last_scheduled": "2026-11-29"
+    },
+    {
       "title": "Lead Me To The Cross",
       "all_time": 10,
       "Jun": 0,
@@ -815,6 +827,18 @@
       "Nov": 0,
       "total": 1,
       "last_scheduled": "2026-06-14"
+    },
+    {
+      "title": "Royal Son",
+      "all_time": 5,
+      "Jun": 0,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 1,
+      "total": 1,
+      "last_scheduled": "2026-11-29"
     },
     {
       "title": "Same God",

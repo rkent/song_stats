@@ -1,7 +1,7 @@
 {
   "title": "By All Time",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-29",
+  "prepared_date": "2026-11-30",
   "footer": [],
   "count": 361,
   "rows": [
@@ -686,6 +686,16 @@
       "last_scheduled": "2026-10-04"
     },
     {
+      "title": "Come Thou Long Expected Jesus",
+      "all_time": 13,
+      "2022": 1,
+      "2023": 1,
+      "2024": 0,
+      "2025": 1,
+      "2026": 1,
+      "last_scheduled": "2026-12-06"
+    },
+    {
       "title": "Fresh Fire",
       "all_time": 13,
       "2022": 3,
@@ -774,16 +784,6 @@
       "2025": 5,
       "2026": 4,
       "last_scheduled": "2026-10-04"
-    },
-    {
-      "title": "Come Thou Long Expected Jesus",
-      "all_time": 12,
-      "2022": 1,
-      "2023": 1,
-      "2024": 0,
-      "2025": 1,
-      "2026": 0,
-      "last_scheduled": "2025-12-21"
     },
     {
       "title": "Do It Again",
@@ -1156,6 +1156,16 @@
       "last_scheduled": "2026-08-02"
     },
     {
+      "title": "A Thousand Hallelujahs",
+      "all_time": 8,
+      "2022": 2,
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 2,
+      "last_scheduled": "2026-12-06"
+    },
+    {
       "title": "All I Need Is You",
       "all_time": 8,
       "2022": 0,
@@ -1194,16 +1204,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2024-04-28"
-    },
-    {
-      "title": "A Thousand Hallelujahs",
-      "all_time": 7,
-      "2022": 2,
-      "2023": 1,
-      "2024": 2,
-      "2025": 1,
-      "2026": 1,
-      "last_scheduled": "2026-09-13"
     },
     {
       "title": "Even Unto Death",
@@ -1274,6 +1274,16 @@
       "2025": 1,
       "2026": 1,
       "last_scheduled": "2026-04-26"
+    },
+    {
+      "title": "Royal Son",
+      "all_time": 6,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 2,
+      "2026": 2,
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Run To The Father",
@@ -1364,16 +1374,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2021-07-25"
-    },
-    {
-      "title": "Royal Son",
-      "all_time": 5,
-      "2022": 0,
-      "2023": 0,
-      "2024": 2,
-      "2025": 2,
-      "2026": 1,
-      "last_scheduled": "2026-11-29"
     },
     {
       "title": "Who Else",
@@ -1524,6 +1524,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2019-02-24"
+    },
+    {
+      "title": "From the Squalor of a Borrowed Stable",
+      "all_time": 3,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1,
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Give Us Clean Hands",
@@ -1694,16 +1704,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2017-05-28"
-    },
-    {
-      "title": "From the Squalor of a Borrowed Stable",
-      "all_time": 2,
-      "2022": 1,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2022-12-04"
     },
     {
       "title": "I Love You Lord",

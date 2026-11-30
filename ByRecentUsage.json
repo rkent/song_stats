@@ -1,11 +1,11 @@
 {
   "title": "By Recent Usage",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-29",
+  "prepared_date": "2026-11-30",
   "footer": [
     "Bold titles: every all-time play of the song happened within these recent years (i.e., new to the congregation)."
   ],
-  "count": 140,
+  "count": 141,
   "rows": [
     {
       "title": "Goodness Of God",
@@ -433,6 +433,14 @@
       "last_scheduled": "2026-07-05"
     },
     {
+      "title": "Royal Son",
+      "all_time": 6,
+      "2025": 2,
+      "2026": 2,
+      "recent": 4,
+      "last_scheduled": "2026-12-06"
+    },
+    {
       "title": "See A Victory",
       "all_time": 15,
       "2025": 2,
@@ -488,6 +496,14 @@
       "2026": 0,
       "recent": 4,
       "last_scheduled": "2025-11-09"
+    },
+    {
+      "title": "A Thousand Hallelujahs",
+      "all_time": 8,
+      "2025": 1,
+      "2026": 2,
+      "recent": 3,
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Be Thou My Vision",
@@ -571,28 +587,12 @@
       "last_scheduled": "2026-04-19"
     },
     {
-      "title": "Royal Son",
-      "all_time": 5,
-      "2025": 2,
-      "2026": 1,
-      "recent": 3,
-      "last_scheduled": "2026-11-29"
-    },
-    {
       "title": "Simple Kingdom",
       "all_time": 9,
       "2025": 1,
       "2026": 2,
       "recent": 3,
       "last_scheduled": "2026-04-02"
-    },
-    {
-      "title": "A Thousand Hallelujahs",
-      "all_time": 7,
-      "2025": 1,
-      "2026": 1,
-      "recent": 2,
-      "last_scheduled": "2026-09-13"
     },
     {
       "title": "All Creatures Of Our God And King",
@@ -641,6 +641,14 @@
       "2026": 1,
       "recent": 2,
       "last_scheduled": "2026-05-24"
+    },
+    {
+      "title": "Come Thou Long Expected Jesus",
+      "all_time": 13,
+      "2025": 1,
+      "2026": 1,
+      "recent": 2,
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Here I Am To Worship",
@@ -885,12 +893,12 @@
       "last_scheduled": "2025-11-23"
     },
     {
-      "title": "Come Thou Long Expected Jesus",
-      "all_time": 12,
-      "2025": 1,
-      "2026": 0,
+      "title": "From the Squalor of a Borrowed Stable",
+      "all_time": 3,
+      "2025": 0,
+      "2026": 1,
       "recent": 1,
-      "last_scheduled": "2025-12-21"
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Give Me Faith",

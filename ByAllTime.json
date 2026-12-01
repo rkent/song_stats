@@ -1,7 +1,7 @@
 {
   "title": "By All Time",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-30",
+  "prepared_date": "2026-12-01",
   "footer": [],
   "count": 361,
   "rows": [
@@ -1276,16 +1276,6 @@
       "last_scheduled": "2026-04-26"
     },
     {
-      "title": "Royal Son",
-      "all_time": 6,
-      "2022": 0,
-      "2023": 0,
-      "2024": 2,
-      "2025": 2,
-      "2026": 2,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "Run To The Father",
       "all_time": 6,
       "2022": 0,
@@ -1374,6 +1364,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2021-07-25"
+    },
+    {
+      "title": "Royal Son",
+      "all_time": 5,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 2,
+      "2026": 1,
+      "last_scheduled": "2026-11-29"
     },
     {
       "title": "Who Else",

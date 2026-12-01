@@ -1,29 +1,16 @@
 {
   "title": "Recent Months",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-30",
+  "prepared_date": "2026-12-01",
   "footer": [
-    "Total songs: 84",
+    "Total songs: 75",
     "Bold titles: every all-time play of the song happened within this report's months (i.e., new to the congregation)."
   ],
-  "count": 84,
+  "count": 75,
   "rows": [
-    {
-      "title": "Washed",
-      "all_time": 6,
-      "Jun": 1,
-      "Jul": 1,
-      "Aug": 1,
-      "Sep": 1,
-      "Oct": 0,
-      "Nov": 1,
-      "total": 5,
-      "last_scheduled": "2026-11-13"
-    },
     {
       "title": "Greatness",
       "all_time": 4,
-      "Jun": 0,
       "Jul": 2,
       "Aug": 0,
       "Sep": 1,
@@ -34,21 +21,19 @@
       "new": true
     },
     {
-      "title": "Firm Foundation (He Won't)",
-      "all_time": 23,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
+      "title": "Washed",
+      "all_time": 6,
+      "Jul": 1,
+      "Aug": 1,
       "Sep": 1,
-      "Oct": 1,
-      "Nov": 0,
-      "total": 3,
-      "last_scheduled": "2026-10-25"
+      "Oct": 0,
+      "Nov": 1,
+      "total": 4,
+      "last_scheduled": "2026-11-13"
     },
     {
       "title": "I Speak Jesus",
       "all_time": 11,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 1,
       "Sep": 0,
@@ -60,7 +45,6 @@
     {
       "title": "Make Room",
       "all_time": 11,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 1,
@@ -72,7 +56,6 @@
     {
       "title": "The Blessing",
       "all_time": 13,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 1,
@@ -82,33 +65,8 @@
       "last_scheduled": "2026-11-15"
     },
     {
-      "title": "The Lord Will Provide",
-      "all_time": 11,
-      "Jun": 1,
-      "Jul": 1,
-      "Aug": 0,
-      "Sep": 1,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 3,
-      "last_scheduled": "2026-09-27"
-    },
-    {
-      "title": "Who Else",
-      "all_time": 5,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 1,
-      "Sep": 0,
-      "Oct": 1,
-      "Nov": 0,
-      "total": 3,
-      "last_scheduled": "2026-11-14"
-    },
-    {
       "title": "Battle Belongs",
       "all_time": 20,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -118,21 +76,8 @@
       "last_scheduled": "2026-11-22"
     },
     {
-      "title": "Be Thou My Vision",
-      "all_time": 28,
-      "Jun": 1,
-      "Jul": 1,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-07-19"
-    },
-    {
       "title": "Because Of Christ",
       "all_time": 14,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -142,21 +87,8 @@
       "last_scheduled": "2026-11-08"
     },
     {
-      "title": "Build My Life",
-      "all_time": 18,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 1,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-10-25"
-    },
-    {
       "title": "Christ Be All Around Me",
       "all_time": 9,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -166,21 +98,8 @@
       "last_scheduled": "2026-10-04"
     },
     {
-      "title": "Christ Be Magnified",
-      "all_time": 16,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 1,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-09-20"
-    },
-    {
       "title": "Cornerstone",
       "all_time": 55,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 1,
@@ -190,9 +109,19 @@
       "last_scheduled": "2026-09-06"
     },
     {
+      "title": "Firm Foundation (He Won't)",
+      "all_time": 23,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 1,
+      "Oct": 1,
+      "Nov": 0,
+      "total": 2,
+      "last_scheduled": "2026-10-25"
+    },
+    {
       "title": "Goodness Of God",
       "all_time": 19,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 1,
@@ -204,7 +133,6 @@
     {
       "title": "Graves Into Gardens",
       "all_time": 23,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -216,7 +144,6 @@
     {
       "title": "I Know A Name",
       "all_time": 8,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 1,
@@ -226,21 +153,8 @@
       "last_scheduled": "2026-09-20"
     },
     {
-      "title": "I Thank God",
-      "all_time": 13,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 1,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-11-14"
-    },
-    {
       "title": "Nothing But The Blood (Plainfield)",
       "all_time": 20,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -252,7 +166,6 @@
     {
       "title": "Praise",
       "all_time": 10,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -264,7 +177,6 @@
     {
       "title": "Raise A Hallelujah",
       "all_time": 25,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -276,7 +188,6 @@
     {
       "title": "Run To The Father",
       "all_time": 6,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 1,
@@ -288,7 +199,6 @@
     {
       "title": "See A Victory",
       "all_time": 15,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -298,45 +208,30 @@
       "last_scheduled": "2026-10-11"
     },
     {
-      "title": "The Wonderful Cross",
-      "all_time": 12,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 1,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-08-02"
-    },
-    {
-      "title": "We Praise You",
-      "all_time": 9,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 1,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 2,
-      "last_scheduled": "2026-08-02"
-    },
-    {
-      "title": "You've Already Won",
-      "all_time": 13,
-      "Jun": 1,
-      "Jul": 0,
+      "title": "The Lord Will Provide",
+      "all_time": 11,
+      "Jul": 1,
       "Aug": 0,
+      "Sep": 1,
+      "Oct": 0,
+      "Nov": 0,
+      "total": 2,
+      "last_scheduled": "2026-09-27"
+    },
+    {
+      "title": "Who Else",
+      "all_time": 5,
+      "Jul": 0,
+      "Aug": 1,
       "Sep": 0,
       "Oct": 1,
       "Nov": 0,
       "total": 2,
-      "last_scheduled": "2026-10-04"
+      "last_scheduled": "2026-11-14"
     },
     {
       "title": "A Thousand Hallelujahs",
       "all_time": 8,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -348,7 +243,6 @@
     {
       "title": "All Creatures Of Our God And King",
       "all_time": 20,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -360,7 +254,6 @@
     {
       "title": "All I Need Is You",
       "all_time": 8,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -372,7 +265,6 @@
     {
       "title": "All My Fountains",
       "all_time": 21,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -384,7 +276,6 @@
     {
       "title": "All My Hope",
       "all_time": 10,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -396,7 +287,6 @@
     {
       "title": "Amazing",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -409,7 +299,6 @@
     {
       "title": "Amazing Grace (My Chains Are Gone)",
       "all_time": 16,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -421,7 +310,6 @@
     {
       "title": "Be Still My Soul",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -432,9 +320,19 @@
       "new": true
     },
     {
+      "title": "Be Thou My Vision",
+      "all_time": 28,
+      "Jul": 1,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-07-19"
+    },
+    {
       "title": "Beautiful",
       "all_time": 23,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -444,9 +342,30 @@
       "last_scheduled": "2026-09-06"
     },
     {
+      "title": "Build My Life",
+      "all_time": 18,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 1,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-10-25"
+    },
+    {
+      "title": "Christ Be Magnified",
+      "all_time": 16,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 1,
+      "Oct": 0,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-09-20"
+    },
+    {
       "title": "Come As You Are",
       "all_time": 14,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -458,7 +377,6 @@
     {
       "title": "Do It Again",
       "all_time": 12,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -470,7 +388,6 @@
     {
       "title": "Fresh Fire",
       "all_time": 13,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -482,7 +399,6 @@
     {
       "title": "Give Me Faith",
       "all_time": 19,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -492,21 +408,8 @@
       "last_scheduled": "2026-09-27"
     },
     {
-      "title": "Glorious Day",
-      "all_time": 25,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-21"
-    },
-    {
       "title": "God I Look To You",
       "all_time": 15,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -518,7 +421,6 @@
     {
       "title": "God I'm Just Grateful",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -531,7 +433,6 @@
     {
       "title": "God So Loved",
       "all_time": 23,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -541,21 +442,8 @@
       "last_scheduled": "2026-08-16"
     },
     {
-      "title": "Gratitude",
-      "all_time": 14,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-11-14"
-    },
-    {
       "title": "Great Are You Lord",
       "all_time": 35,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -565,21 +453,8 @@
       "last_scheduled": "2026-11-15"
     },
     {
-      "title": "Great Things",
-      "all_time": 26,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-07"
-    },
-    {
       "title": "Holy Forever",
       "all_time": 10,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -591,7 +466,6 @@
     {
       "title": "Holy Holy Holy",
       "all_time": 5,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -601,21 +475,8 @@
       "last_scheduled": "2026-11-01"
     },
     {
-      "title": "Holy Spirit",
-      "all_time": 31,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-21"
-    },
-    {
       "title": "Hosanna",
       "all_time": 12,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -625,21 +486,8 @@
       "last_scheduled": "2026-10-11"
     },
     {
-      "title": "House Of The Lord",
-      "all_time": 20,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-21"
-    },
-    {
       "title": "How Deep The Father's Love For Us",
       "all_time": 26,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -651,7 +499,6 @@
     {
       "title": "How Great Is Our God",
       "all_time": 6,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -661,21 +508,8 @@
       "last_scheduled": "2026-08-09"
     },
     {
-      "title": "How He Loves",
-      "all_time": 27,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-28"
-    },
-    {
       "title": "I Stand Amazed in the Presence",
       "all_time": 2,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -685,9 +519,19 @@
       "last_scheduled": "2026-08-23"
     },
     {
+      "title": "I Thank God",
+      "all_time": 13,
+      "Jul": 0,
+      "Aug": 1,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-11-14"
+    },
+    {
       "title": "In Christ Alone",
       "all_time": 27,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -699,7 +543,6 @@
     {
       "title": "It Is Well",
       "all_time": 29,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -711,7 +554,6 @@
     {
       "title": "Jesus Paid It All",
       "all_time": 29,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -723,7 +565,6 @@
     {
       "title": "King Of Kings",
       "all_time": 13,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -735,7 +576,6 @@
     {
       "title": "Lead Me To The Cross",
       "all_time": 10,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -747,7 +587,6 @@
     {
       "title": "Lord I Need You",
       "all_time": 30,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 1,
       "Sep": 0,
@@ -759,7 +598,6 @@
     {
       "title": "Made New",
       "all_time": 22,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -771,7 +609,6 @@
     {
       "title": "Open The Eyes Of My Heart",
       "all_time": 2,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -783,7 +620,6 @@
     {
       "title": "Praise To The Lord the Almighty",
       "all_time": 2,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -795,7 +631,6 @@
     {
       "title": "Psalm 23 (I Am Not Alone)",
       "all_time": 15,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -807,7 +642,6 @@
     {
       "title": "Reckless Love",
       "all_time": 48,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -817,33 +651,19 @@
       "last_scheduled": "2026-11-14"
     },
     {
-      "title": "Rest On Us",
-      "all_time": 13,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-14"
-    },
-    {
       "title": "Royal Son",
-      "all_time": 6,
-      "Jun": 0,
+      "all_time": 5,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
       "Oct": 0,
       "Nov": 1,
       "total": 1,
-      "last_scheduled": "2026-12-06"
+      "last_scheduled": "2026-11-29"
     },
     {
       "title": "Same God",
       "all_time": 11,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -855,7 +675,6 @@
     {
       "title": "Spirit Lead Me",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -868,7 +687,6 @@
     {
       "title": "Thank You Jesus For The Blood",
       "all_time": 4,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -880,7 +698,6 @@
     {
       "title": "The Church's One Foundation",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -893,7 +710,6 @@
     {
       "title": "The Father's House",
       "all_time": 16,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -905,7 +721,6 @@
     {
       "title": "The River",
       "all_time": 20,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -915,22 +730,19 @@
       "last_scheduled": "2027-01-24"
     },
     {
-      "title": "The Stand",
-      "all_time": 1,
-      "Jun": 1,
+      "title": "The Wonderful Cross",
+      "all_time": 12,
       "Jul": 0,
-      "Aug": 0,
+      "Aug": 1,
       "Sep": 0,
       "Oct": 0,
       "Nov": 0,
       "total": 1,
-      "last_scheduled": "2026-06-21",
-      "new": true
+      "last_scheduled": "2026-08-02"
     },
     {
       "title": "This I Believe",
       "all_time": 44,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -942,7 +754,6 @@
     {
       "title": "This Is Amazing Grace",
       "all_time": 74,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -954,7 +765,6 @@
     {
       "title": "This Is Our God",
       "all_time": 14,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -966,7 +776,6 @@
     {
       "title": "This Little Light of Mine",
       "all_time": 2,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 1,
@@ -976,21 +785,8 @@
       "last_scheduled": "2026-09-27"
     },
     {
-      "title": "Trust In God",
-      "all_time": 9,
-      "Jun": 1,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "total": 1,
-      "last_scheduled": "2026-06-07"
-    },
-    {
       "title": "We Exalt Thee",
       "all_time": 1,
-      "Jun": 0,
       "Jul": 1,
       "Aug": 0,
       "Sep": 0,
@@ -1001,9 +797,19 @@
       "new": true
     },
     {
+      "title": "We Praise You",
+      "all_time": 9,
+      "Jul": 0,
+      "Aug": 1,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-08-02"
+    },
+    {
       "title": "What A Beautiful Name",
       "all_time": 33,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -1015,7 +821,6 @@
     {
       "title": "Who You Say I Am",
       "all_time": 32,
-      "Jun": 0,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -1023,6 +828,17 @@
       "Nov": 1,
       "total": 1,
       "last_scheduled": "2026-11-08"
+    },
+    {
+      "title": "You've Already Won",
+      "all_time": 13,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 1,
+      "Nov": 0,
+      "total": 1,
+      "last_scheduled": "2026-10-04"
     }
   ]
 }

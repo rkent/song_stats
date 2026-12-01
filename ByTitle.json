@@ -1,7 +1,7 @@
 {
   "title": "By Title",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-11-30",
+  "prepared_date": "2026-12-01",
   "footer": [],
   "count": 361,
   "rows": [
@@ -2687,13 +2687,13 @@
     },
     {
       "title": "Royal Son",
-      "all_time": 6,
+      "all_time": 5,
       "2022": 0,
       "2023": 0,
       "2024": 2,
       "2025": 2,
-      "2026": 2,
-      "last_scheduled": "2026-12-06"
+      "2026": 1,
+      "last_scheduled": "2026-11-29"
     },
     {
       "title": "Run To The Father",

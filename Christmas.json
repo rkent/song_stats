@@ -1,11 +1,11 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-02",
+  "prepared_date": "2026-12-03",
   "footer": [
-    "Total songs: 32"
+    "Total songs: 33"
   ],
-  "count": 32,
+  "count": 33,
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
@@ -236,6 +236,16 @@
       "2025": 1,
       "2026": 1,
       "last_scheduled": null
+    },
+    {
+      "title": "I Heard The Bells On Christmas Day",
+      "all_time": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1,
+      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Lo How A Rose",

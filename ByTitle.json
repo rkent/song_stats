@@ -1,7 +1,7 @@
 {
   "title": "By Title",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-03",
+  "prepared_date": "2026-12-04",
   "footer": [],
   "count": 361,
   "rows": [
@@ -67,13 +67,13 @@
     },
     {
       "title": "A Thousand Hallelujahs",
-      "all_time": 8,
+      "all_time": 7,
       "2022": 2,
       "2023": 1,
       "2024": 2,
       "2025": 1,
-      "2026": 2,
-      "last_scheduled": "2026-12-06"
+      "2026": 1,
+      "last_scheduled": "2026-09-13"
     },
     {
       "title": "Abandoned",
@@ -1137,13 +1137,13 @@
     },
     {
       "title": "From the Squalor of a Borrowed Stable",
-      "all_time": 3,
+      "all_time": 2,
       "2022": 1,
       "2023": 0,
       "2024": 0,
       "2025": 0,
-      "2026": 1,
-      "last_scheduled": "2026-12-06"
+      "2026": 0,
+      "last_scheduled": "2022-12-04"
     },
     {
       "title": "Give Me Faith",

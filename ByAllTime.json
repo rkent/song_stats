@@ -1,7 +1,7 @@
 {
   "title": "By All Time",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-03",
+  "prepared_date": "2026-12-04",
   "footer": [],
   "count": 361,
   "rows": [
@@ -1156,16 +1156,6 @@
       "last_scheduled": "2026-08-02"
     },
     {
-      "title": "A Thousand Hallelujahs",
-      "all_time": 8,
-      "2022": 2,
-      "2023": 1,
-      "2024": 2,
-      "2025": 1,
-      "2026": 2,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "All I Need Is You",
       "all_time": 8,
       "2022": 0,
@@ -1204,6 +1194,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2024-04-28"
+    },
+    {
+      "title": "A Thousand Hallelujahs",
+      "all_time": 7,
+      "2022": 2,
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1,
+      "last_scheduled": "2026-09-13"
     },
     {
       "title": "Even Unto Death",
@@ -1526,16 +1526,6 @@
       "last_scheduled": "2019-02-24"
     },
     {
-      "title": "From the Squalor of a Borrowed Stable",
-      "all_time": 3,
-      "2022": 1,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 1,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "Give Us Clean Hands",
       "all_time": 3,
       "2022": 1,
@@ -1704,6 +1694,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2017-05-28"
+    },
+    {
+      "title": "From the Squalor of a Borrowed Stable",
+      "all_time": 2,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": "2022-12-04"
     },
     {
       "title": "I Love You Lord",

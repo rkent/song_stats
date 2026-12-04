@@ -1,7 +1,7 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-03",
+  "prepared_date": "2026-12-04",
   "footer": [
     "Total songs: 33"
   ],
@@ -9,12 +9,12 @@
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
-      "all_time": 20,
+      "all_time": 21,
       "2022": 3,
       "2023": 3,
       "2024": 1,
       "2025": 2,
-      "2026": 1,
+      "2026": 2,
       "last_scheduled": "2026-12-20"
     },
     {
@@ -88,6 +88,16 @@
       "last_scheduled": "2026-11-29"
     },
     {
+      "title": "How Many Kings",
+      "all_time": 7,
+      "2022": 1,
+      "2023": 1,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1,
+      "last_scheduled": "2026-12-06"
+    },
+    {
       "title": "What Child Is This",
       "all_time": 7,
       "2022": 1,
@@ -106,16 +116,6 @@
       "2025": 1,
       "2026": 0,
       "last_scheduled": "2025-12-24"
-    },
-    {
-      "title": "How Many Kings",
-      "all_time": 6,
-      "2022": 1,
-      "2023": 1,
-      "2024": 2,
-      "2025": 1,
-      "2026": 0,
-      "last_scheduled": "2025-12-07"
     },
     {
       "title": "It Came Upon A Midnight Clear",

@@ -1,11 +1,11 @@
 {
   "title": "By Recent Usage",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-03",
+  "prepared_date": "2026-12-04",
   "footer": [
     "Bold titles: every all-time play of the song happened within these recent years (i.e., new to the congregation)."
   ],
-  "count": 141,
+  "count": 140,
   "rows": [
     {
       "title": "Goodness Of God",
@@ -490,14 +490,6 @@
       "last_scheduled": "2025-11-09"
     },
     {
-      "title": "A Thousand Hallelujahs",
-      "all_time": 8,
-      "2025": 1,
-      "2026": 2,
-      "recent": 3,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "Be Thou My Vision",
       "all_time": 28,
       "2025": 1,
@@ -593,6 +585,14 @@
       "2026": 2,
       "recent": 3,
       "last_scheduled": "2026-04-02"
+    },
+    {
+      "title": "A Thousand Hallelujahs",
+      "all_time": 7,
+      "2025": 1,
+      "2026": 1,
+      "recent": 2,
+      "last_scheduled": "2026-09-13"
     },
     {
       "title": "All Creatures Of Our God And King",
@@ -891,14 +891,6 @@
       "2026": 0,
       "recent": 1,
       "last_scheduled": "2025-11-23"
-    },
-    {
-      "title": "From the Squalor of a Borrowed Stable",
-      "all_time": 3,
-      "2025": 0,
-      "2026": 1,
-      "recent": 1,
-      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Give Me Faith",

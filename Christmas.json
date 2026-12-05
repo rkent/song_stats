@@ -1,11 +1,11 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-04",
+  "prepared_date": "2026-12-05",
   "footer": [
-    "Total songs: 33"
+    "Total songs: 29"
   ],
-  "count": 33,
+  "count": 29,
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
@@ -138,16 +138,6 @@
       "last_scheduled": "2026-12-13"
     },
     {
-      "title": "Go Tell It On The Mountain",
-      "all_time": 5,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2021-12-19"
-    },
-    {
       "title": "The First Noel",
       "all_time": 5,
       "2022": 1,
@@ -196,26 +186,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2024-12-15"
-    },
-    {
-      "title": "Do You Hear What I Hear",
-      "all_time": 2,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2014-12-28"
-    },
-    {
-      "title": "Glory In The Highest",
-      "all_time": 2,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2018-12-16"
     },
     {
       "title": "In The Bleak Midwinter",
@@ -286,16 +256,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2020-12-13"
-    },
-    {
-      "title": "What Can I Give To The King",
-      "all_time": 1,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2018-12-23"
     },
     {
       "title": "Mercy In A Manger",

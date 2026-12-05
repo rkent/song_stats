@@ -1,11 +1,11 @@
 {
-  "title": "Not Played Since 2022-12-04",
+  "title": "Not Played Since 2022-12-05",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-04",
+  "prepared_date": "2026-12-05",
   "footer": [
-    "Total songs: 61"
+    "Total songs: 62"
   ],
-  "count": 61,
+  "count": 62,
   "rows": [
     {
       "title": "Open Up The Sky",
@@ -616,6 +616,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2022-11-27"
+    },
+    {
+      "title": "From the Squalor of a Borrowed Stable",
+      "all_time": 2,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": "2022-12-04"
     }
   ]
 }

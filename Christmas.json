@@ -1,7 +1,7 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-08",
+  "prepared_date": "2026-12-09",
   "footer": [
     "Total songs: 29"
   ],
@@ -9,23 +9,33 @@
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
-      "all_time": 21,
+      "all_time": 22,
       "2022": 3,
       "2023": 3,
       "2024": 1,
       "2025": 2,
-      "2026": 2,
-      "last_scheduled": "2026-12-20"
+      "2026": 3,
+      "last_scheduled": "2026-12-24"
     },
     {
       "title": "O Come All Ye Faithful",
-      "all_time": 18,
+      "all_time": 20,
       "2022": 1,
       "2023": 3,
       "2024": 1,
       "2025": 2,
-      "2026": 0,
-      "last_scheduled": "2025-12-24"
+      "2026": 2,
+      "last_scheduled": "2026-12-24"
+    },
+    {
+      "title": "Joy To The World",
+      "all_time": 17,
+      "2022": 2,
+      "2023": 2,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1,
+      "last_scheduled": "2026-12-24"
     },
     {
       "title": "Angels We Have Heard On High",
@@ -38,24 +48,14 @@
       "last_scheduled": "2024-12-15"
     },
     {
-      "title": "Joy To The World",
-      "all_time": 16,
-      "2022": 2,
-      "2023": 2,
-      "2024": 1,
-      "2025": 2,
-      "2026": 0,
-      "last_scheduled": "2025-12-28"
-    },
-    {
       "title": "Joy To The World (Unspeakable Joy)",
-      "all_time": 14,
+      "all_time": 15,
       "2022": 2,
       "2023": 1,
       "2024": 1,
       "2025": 1,
-      "2026": 0,
-      "last_scheduled": "2025-12-14"
+      "2026": 1,
+      "last_scheduled": "2026-12-13"
     },
     {
       "title": "Silent Night",
@@ -64,6 +64,16 @@
       "2023": 1,
       "2024": 1,
       "2025": 0,
+      "2026": 1,
+      "last_scheduled": "2026-12-24"
+    },
+    {
+      "title": "Away In A Manger",
+      "all_time": 7,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
       "2026": 1,
       "last_scheduled": "2026-12-24"
     },
@@ -98,6 +108,16 @@
       "last_scheduled": "2026-12-06"
     },
     {
+      "title": "O Little Town Of Bethlehem",
+      "all_time": 7,
+      "2022": 1,
+      "2023": 1,
+      "2024": 0,
+      "2025": 1,
+      "2026": 2,
+      "last_scheduled": "2026-12-24"
+    },
+    {
       "title": "What Child Is This",
       "all_time": 7,
       "2022": 1,
@@ -108,16 +128,6 @@
       "last_scheduled": "2025-12-28"
     },
     {
-      "title": "Away In A Manger",
-      "all_time": 6,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 1,
-      "2026": 0,
-      "last_scheduled": "2025-12-24"
-    },
-    {
       "title": "It Came Upon A Midnight Clear",
       "all_time": 6,
       "2022": 0,
@@ -126,16 +136,6 @@
       "2025": 2,
       "2026": 1,
       "last_scheduled": "2026-11-29"
-    },
-    {
-      "title": "O Little Town Of Bethlehem",
-      "all_time": 6,
-      "2022": 1,
-      "2023": 1,
-      "2024": 0,
-      "2025": 1,
-      "2026": 1,
-      "last_scheduled": "2026-12-13"
     },
     {
       "title": "The First Noel",
@@ -248,14 +248,14 @@
       "last_scheduled": "2024-12-01"
     },
     {
-      "title": "We Three Kings",
+      "title": "We Three Kings (We're Not Lost)",
       "all_time": 1,
       "2022": 0,
       "2023": 0,
       "2024": 0,
       "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2020-12-13"
+      "2026": 1,
+      "last_scheduled": "2026-12-13"
     },
     {
       "title": "Mercy In A Manger",

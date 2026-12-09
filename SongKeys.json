@@ -1,9 +1,9 @@
 {
   "title": "Songs by Key",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-08",
+  "prepared_date": "2026-12-09",
   "footer": [],
-  "count": 342,
+  "count": 343,
   "rows": [
     {
       "title": "10,000 Reasons (Bless The Lord)",
@@ -296,12 +296,12 @@
       "title": "Away In A Manger",
       "keys": [
         {
-          "key": "G",
+          "key": "D",
           "count": 3
         },
         {
-          "key": "D",
-          "count": 2
+          "key": "G",
+          "count": 3
         }
       ]
     },
@@ -1522,7 +1522,7 @@
         },
         {
           "key": "F",
-          "count": 9
+          "count": 10
         },
         {
           "key": "C",
@@ -2156,7 +2156,7 @@
       "keys": [
         {
           "key": "C",
-          "count": 14
+          "count": 15
         },
         {
           "key": "D",
@@ -2173,7 +2173,7 @@
         },
         {
           "key": "C",
-          "count": 3
+          "count": 4
         },
         {
           "key": "F",
@@ -2602,7 +2602,7 @@
       "keys": [
         {
           "key": "D",
-          "count": 2
+          "count": 3
         },
         {
           "key": "Bb",
@@ -2663,11 +2663,11 @@
       "keys": [
         {
           "key": "G",
-          "count": 9
+          "count": 10
         },
         {
           "key": "A",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -2750,7 +2750,7 @@
       "keys": [
         {
           "key": "D",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -3283,7 +3283,7 @@
       "keys": [
         {
           "key": "A",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -3976,6 +3976,15 @@
         {
           "key": "A",
           "count": 9
+        }
+      ]
+    },
+    {
+      "title": "We Three Kings (We're Not Lost)",
+      "keys": [
+        {
+          "key": "G",
+          "count": 1
         }
       ]
     },

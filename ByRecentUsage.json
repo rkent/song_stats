@@ -1,7 +1,7 @@
 {
   "title": "By Recent Usage",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-08",
+  "prepared_date": "2026-12-09",
   "footer": [
     "Bold titles: every all-time play of the song happened within these recent years (i.e., new to the congregation)."
   ],
@@ -718,6 +718,14 @@
       "last_scheduled": "2026-04-26"
     },
     {
+      "title": "Noel",
+      "all_time": 4,
+      "2025": 1,
+      "2026": 1,
+      "recent": 2,
+      "last_scheduled": "2026-12-13"
+    },
+    {
       "title": "Oceans (Where Feet May Fail)",
       "all_time": 31,
       "2025": 1,
@@ -1015,14 +1023,6 @@
       "2026": 0,
       "recent": 1,
       "last_scheduled": "2025-12-14"
-    },
-    {
-      "title": "Noel",
-      "all_time": 3,
-      "2025": 1,
-      "2026": 0,
-      "recent": 1,
-      "last_scheduled": "2025-11-30"
     },
     {
       "title": "O Come To The Altar",

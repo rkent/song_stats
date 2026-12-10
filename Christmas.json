@@ -1,7 +1,7 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-09",
+  "prepared_date": "2026-12-10",
   "footer": [
     "Total songs: 29"
   ],
@@ -59,12 +59,12 @@
     },
     {
       "title": "Silent Night",
-      "all_time": 9,
+      "all_time": 8,
       "2022": 1,
       "2023": 1,
       "2024": 1,
       "2025": 0,
-      "2026": 1,
+      "2026": 0,
       "last_scheduled": "2026-12-24"
     },
     {

@@ -1,9 +1,9 @@
 {
   "title": "By All Time",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-12",
+  "prepared_date": "2026-12-13",
   "footer": [],
-  "count": 361,
+  "count": 362,
   "rows": [
     {
       "title": "This Is Amazing Grace",
@@ -719,6 +719,16 @@
       "title": "Happy Day",
       "all_time": 13,
       "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": "2019-11-17"
+    },
+    {
+      "title": "I Saw The Light",
+      "all_time": 13,
+      "2022": 1,
       "2023": 0,
       "2024": 0,
       "2025": 0,

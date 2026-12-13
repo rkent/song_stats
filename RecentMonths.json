@@ -1,12 +1,12 @@
 {
   "title": "Recent Months",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-12",
+  "prepared_date": "2026-12-13",
   "footer": [
-    "Total songs: 76",
+    "Total songs: 77",
     "Bold titles: every all-time play of the song happened within this report's months (i.e., new to the congregation)."
   ],
-  "count": 76,
+  "count": 77,
   "rows": [
     {
       "title": "Greatness",
@@ -671,6 +671,18 @@
       "Dec": 0,
       "total": 1,
       "last_scheduled": "2027-01-24"
+    },
+    {
+      "title": "Noel",
+      "all_time": 4,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "Dec": 1,
+      "total": 1,
+      "last_scheduled": "2026-12-13"
     },
     {
       "title": "Open The Eyes Of My Heart",

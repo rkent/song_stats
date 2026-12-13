@@ -1,11 +1,11 @@
 {
-  "title": "Not Played Since 2022-12-12",
+  "title": "Not Played Since 2022-12-13",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-12",
+  "prepared_date": "2026-12-13",
   "footer": [
-    "Total songs: 62"
+    "Total songs: 63"
   ],
-  "count": 62,
+  "count": 63,
   "rows": [
     {
       "title": "Open Up The Sky",
@@ -176,6 +176,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2019-09-08"
+    },
+    {
+      "title": "Happy Day",
+      "all_time": 13,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": "2019-11-17"
     },
     {
       "title": "No Longer Slaves",

@@ -1,7 +1,7 @@
 {
   "title": "Songs by Key",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-14",
+  "prepared_date": "2026-12-15",
   "footer": [],
   "count": 343,
   "rows": [
@@ -241,7 +241,11 @@
       "keys": [
         {
           "key": "A",
-          "count": 2
+          "count": 1
+        },
+        {
+          "key": "B",
+          "count": 1
         },
         {
           "key": "D",

@@ -1,11 +1,11 @@
 {
   "title": "By Recent Usage",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-15",
+  "prepared_date": "2026-12-16",
   "footer": [
     "Bold titles: every all-time play of the song happened within these recent years (i.e., new to the congregation)."
   ],
-  "count": 140,
+  "count": 141,
   "rows": [
     {
       "title": "Goodness Of God",
@@ -849,6 +849,14 @@
       "recent": 1,
       "last_scheduled": "2026-05-03",
       "new": true
+    },
+    {
+      "title": "Angels From The Realms Of Glory",
+      "all_time": 3,
+      "2025": 0,
+      "2026": 1,
+      "recent": 1,
+      "last_scheduled": "2018-12-23"
     },
     {
       "title": "Be Still My Soul",

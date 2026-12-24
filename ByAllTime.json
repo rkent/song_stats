@@ -1,7 +1,7 @@
 {
   "title": "By All Time",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-23",
+  "prepared_date": "2026-12-24",
   "footer": [],
   "count": 362,
   "rows": [
@@ -546,6 +546,16 @@
       "last_scheduled": "2026-09-20"
     },
     {
+      "title": "Come Thou Fount",
+      "all_time": 16,
+      "2022": 0,
+      "2023": 1,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1,
+      "last_scheduled": "2026-12-27"
+    },
+    {
       "title": "How Great Thou Art",
       "all_time": 16,
       "2022": 1,
@@ -584,16 +594,6 @@
       "2025": 1,
       "2026": 0,
       "last_scheduled": "2025-06-29"
-    },
-    {
-      "title": "Come Thou Fount",
-      "all_time": 15,
-      "2022": 0,
-      "2023": 1,
-      "2024": 0,
-      "2025": 0,
-      "2026": 0,
-      "last_scheduled": "2023-04-23"
     },
     {
       "title": "God I Look To You",
@@ -656,6 +656,16 @@
       "last_scheduled": "2026-08-16"
     },
     {
+      "title": "Come Thou Long Expected Jesus",
+      "all_time": 14,
+      "2022": 1,
+      "2023": 1,
+      "2024": 0,
+      "2025": 1,
+      "2026": 2,
+      "last_scheduled": "2026-12-24"
+    },
+    {
       "title": "Gratitude",
       "all_time": 14,
       "2022": 2,
@@ -684,16 +694,6 @@
       "2025": 4,
       "2026": 3,
       "last_scheduled": "2026-10-04"
-    },
-    {
-      "title": "Come Thou Long Expected Jesus",
-      "all_time": 13,
-      "2022": 1,
-      "2023": 1,
-      "2024": 0,
-      "2025": 1,
-      "2026": 1,
-      "last_scheduled": "2026-12-06"
     },
     {
       "title": "Fresh Fire",
@@ -1376,6 +1376,16 @@
       "last_scheduled": "2021-07-25"
     },
     {
+      "title": "Noel",
+      "all_time": 5,
+      "2022": 0,
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 2,
+      "last_scheduled": "2026-12-27"
+    },
+    {
       "title": "Royal Son",
       "all_time": 5,
       "2022": 0,
@@ -1446,16 +1456,6 @@
       "last_scheduled": "2020-08-16"
     },
     {
-      "title": "Noel",
-      "all_time": 4,
-      "2022": 0,
-      "2023": 1,
-      "2024": 1,
-      "2025": 1,
-      "2026": 1,
-      "last_scheduled": "2026-12-13"
-    },
-    {
       "title": "Nothing Else",
       "all_time": 4,
       "2022": 0,
@@ -1494,16 +1494,6 @@
       "2025": 0,
       "2026": 4,
       "last_scheduled": "2026-11-22"
-    },
-    {
-      "title": "Angels From The Realms Of Glory",
-      "all_time": 3,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 1,
-      "last_scheduled": "2018-12-23"
     },
     {
       "title": "Blessed Assurance",
@@ -1654,6 +1644,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2017-12-10"
+    },
+    {
+      "title": "Angels From The Realms Of Glory",
+      "all_time": 2,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": "2018-12-23"
     },
     {
       "title": "At The Cross (Love Ran Red)",

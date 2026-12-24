@@ -1,7 +1,7 @@
 {
   "title": "By Recent Usage",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-23",
+  "prepared_date": "2026-12-24",
   "footer": [
     "Bold titles: every all-time play of the song happened within these recent years (i.e., new to the congregation)."
   ],
@@ -506,6 +506,14 @@
       "last_scheduled": "2026-10-25"
     },
     {
+      "title": "Come Thou Long Expected Jesus",
+      "all_time": 14,
+      "2025": 1,
+      "2026": 2,
+      "recent": 3,
+      "last_scheduled": "2026-12-24"
+    },
+    {
       "title": "Crown Him With Many Crowns",
       "all_time": 3,
       "2025": 2,
@@ -553,6 +561,14 @@
       "2026": 2,
       "recent": 3,
       "last_scheduled": "2026-05-10"
+    },
+    {
+      "title": "Noel",
+      "all_time": 5,
+      "2025": 1,
+      "2026": 2,
+      "recent": 3,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Nothing Else",
@@ -643,14 +659,6 @@
       "last_scheduled": "2026-05-24"
     },
     {
-      "title": "Come Thou Long Expected Jesus",
-      "all_time": 13,
-      "2025": 1,
-      "2026": 1,
-      "recent": 2,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "Here I Am To Worship",
       "all_time": 7,
       "2025": 2,
@@ -716,14 +724,6 @@
       "2026": 1,
       "recent": 2,
       "last_scheduled": "2026-04-26"
-    },
-    {
-      "title": "Noel",
-      "all_time": 4,
-      "2025": 1,
-      "2026": 1,
-      "recent": 2,
-      "last_scheduled": "2026-12-13"
     },
     {
       "title": "Oceans (Where Feet May Fail)",
@@ -851,14 +851,6 @@
       "new": true
     },
     {
-      "title": "Angels From The Realms Of Glory",
-      "all_time": 3,
-      "2025": 0,
-      "2026": 1,
-      "recent": 1,
-      "last_scheduled": "2018-12-23"
-    },
-    {
       "title": "Be Still My Soul",
       "all_time": 1,
       "2025": 0,
@@ -899,6 +891,14 @@
       "2026": 1,
       "recent": 1,
       "last_scheduled": "2026-02-01"
+    },
+    {
+      "title": "Come Thou Fount",
+      "all_time": 16,
+      "2025": 0,
+      "2026": 1,
+      "recent": 1,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Come Thou Fount Of Every Blessing",

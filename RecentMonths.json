@@ -1,12 +1,12 @@
 {
   "title": "Recent Months",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-23",
+  "prepared_date": "2026-12-24",
   "footer": [
-    "Total songs: 77",
+    "Total songs: 78",
     "Bold titles: every all-time play of the song happened within this report's months (i.e., new to the congregation)."
   ],
-  "count": 77,
+  "count": 78,
   "rows": [
     {
       "title": "Greatness",
@@ -104,6 +104,18 @@
       "Dec": 0,
       "total": 2,
       "last_scheduled": "2026-10-04"
+    },
+    {
+      "title": "Come Thou Long Expected Jesus",
+      "all_time": 14,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "Dec": 2,
+      "total": 2,
+      "last_scheduled": "2026-12-24"
     },
     {
       "title": "Cornerstone",
@@ -408,18 +420,6 @@
       "last_scheduled": "2026-08-16"
     },
     {
-      "title": "Come Thou Long Expected Jesus",
-      "all_time": 13,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "Dec": 1,
-      "total": 1,
-      "last_scheduled": "2026-12-06"
-    },
-    {
       "title": "Do It Again",
       "all_time": 12,
       "Jul": 0,
@@ -674,7 +674,7 @@
     },
     {
       "title": "Noel",
-      "all_time": 4,
+      "all_time": 5,
       "Jul": 0,
       "Aug": 0,
       "Sep": 0,
@@ -682,7 +682,7 @@
       "Nov": 0,
       "Dec": 1,
       "total": 1,
-      "last_scheduled": "2026-12-13"
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Open The Eyes Of My Heart",
@@ -755,6 +755,18 @@
       "Dec": 0,
       "total": 1,
       "last_scheduled": "2026-11-15"
+    },
+    {
+      "title": "Silent Night: Candle Lighting",
+      "all_time": 2,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "Dec": 1,
+      "total": 1,
+      "last_scheduled": null
     },
     {
       "title": "Spirit Lead Me",

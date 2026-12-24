@@ -1,7 +1,7 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-23",
+  "prepared_date": "2026-12-24",
   "footer": [
     "Total songs: 30"
   ],
@@ -9,23 +9,23 @@
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
-      "all_time": 22,
+      "all_time": 21,
       "2022": 3,
       "2023": 3,
       "2024": 1,
       "2025": 2,
-      "2026": 3,
-      "last_scheduled": "2026-12-24"
+      "2026": 2,
+      "last_scheduled": "2026-12-20"
     },
     {
       "title": "O Come All Ye Faithful",
-      "all_time": 20,
+      "all_time": 21,
       "2022": 1,
       "2023": 3,
       "2024": 1,
       "2025": 2,
-      "2026": 2,
-      "last_scheduled": "2026-12-24"
+      "2026": 3,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Angels We Have Heard On High",
@@ -39,23 +39,33 @@
     },
     {
       "title": "Joy To The World",
-      "all_time": 16,
+      "all_time": 17,
       "2022": 2,
       "2023": 2,
       "2024": 1,
       "2025": 2,
-      "2026": 0,
-      "last_scheduled": "2025-12-28"
+      "2026": 1,
+      "last_scheduled": "2026-12-24"
     },
     {
       "title": "Joy To The World (Unspeakable Joy)",
-      "all_time": 16,
+      "all_time": 15,
       "2022": 2,
       "2023": 1,
       "2024": 1,
       "2025": 1,
-      "2026": 2,
-      "last_scheduled": "2026-12-24"
+      "2026": 1,
+      "last_scheduled": "2026-12-13"
+    },
+    {
+      "title": "Go Tell It On The Mountain (Go Tell It)",
+      "all_time": 8,
+      "2022": 1,
+      "2023": 0,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Silent Night",
@@ -66,16 +76,6 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2026-12-24"
-    },
-    {
-      "title": "Go Tell It On The Mountain (Go Tell It)",
-      "all_time": 7,
-      "2022": 1,
-      "2023": 0,
-      "2024": 2,
-      "2025": 1,
-      "2026": 0,
-      "last_scheduled": "2025-12-28"
     },
     {
       "title": "God Rest Ye Merry Gentlemen",
@@ -139,13 +139,13 @@
     },
     {
       "title": "The First Noel",
-      "all_time": 5,
+      "all_time": 6,
       "2022": 1,
       "2023": 0,
       "2024": 0,
       "2025": 1,
-      "2026": 1,
-      "last_scheduled": "2026-12-06"
+      "2026": 2,
+      "last_scheduled": "2026-12-24"
     },
     {
       "title": "All Creation Sing (Joy To The World)",
@@ -178,16 +178,6 @@
       "last_scheduled": "2026-11-29"
     },
     {
-      "title": "Angels From The Realms Of Glory",
-      "all_time": 3,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0,
-      "2026": 1,
-      "last_scheduled": "2026-12-24"
-    },
-    {
       "title": "It Came Upon The Midnight Clear",
       "all_time": 3,
       "2022": 2,
@@ -196,6 +186,16 @@
       "2025": 0,
       "2026": 0,
       "last_scheduled": "2024-12-15"
+    },
+    {
+      "title": "Angels From The Realms Of Glory",
+      "all_time": 2,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0,
+      "last_scheduled": null
     },
     {
       "title": "In The Bleak Midwinter",

@@ -1,11 +1,11 @@
 {
   "title": "Christmas Songs",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-25",
+  "prepared_date": "2026-12-26",
   "footer": [
-    "Total songs: 30"
+    "Total songs: 31"
   ],
-  "count": 30,
+  "count": 31,
   "rows": [
     {
       "title": "Hark The Herald Angels Sing",
@@ -216,6 +216,16 @@
       "2025": 1,
       "2026": 1,
       "last_scheduled": null
+    },
+    {
+      "title": "Good King Wenceslas (Kindness)",
+      "all_time": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "I Heard The Bells On Christmas Day",

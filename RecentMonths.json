@@ -1,12 +1,12 @@
 {
   "title": "Recent Months",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-26",
+  "prepared_date": "2026-12-27",
   "footer": [
-    "Total songs: 78",
+    "Total songs: 79",
     "Bold titles: every all-time play of the song happened within this report's months (i.e., new to the congregation)."
   ],
-  "count": 78,
+  "count": 79,
   "rows": [
     {
       "title": "Greatness",
@@ -43,7 +43,7 @@
       "Nov": 0,
       "Dec": 0,
       "total": 3,
-      "last_scheduled": "2026-11-13"
+      "last_scheduled": "2027-01-03"
     },
     {
       "title": "Make Room",
@@ -139,7 +139,7 @@
       "Nov": 0,
       "Dec": 0,
       "total": 2,
-      "last_scheduled": "2026-10-25"
+      "last_scheduled": "2027-01-03"
     },
     {
       "title": "Goodness Of God",
@@ -176,6 +176,18 @@
       "Dec": 0,
       "total": 2,
       "last_scheduled": "2026-09-20"
+    },
+    {
+      "title": "Noel",
+      "all_time": 5,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "Dec": 2,
+      "total": 2,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Nothing But The Blood (Plainfield)",
@@ -259,7 +271,7 @@
       "Nov": 0,
       "Dec": 0,
       "total": 2,
-      "last_scheduled": "2026-11-14"
+      "last_scheduled": "2027-01-03"
     },
     {
       "title": "A Thousand Hallelujahs",
@@ -418,6 +430,18 @@
       "Dec": 0,
       "total": 1,
       "last_scheduled": "2026-08-16"
+    },
+    {
+      "title": "Come Thou Fount",
+      "all_time": 16,
+      "Jul": 0,
+      "Aug": 0,
+      "Sep": 0,
+      "Oct": 0,
+      "Nov": 0,
+      "Dec": 1,
+      "total": 1,
+      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Do It Again",
@@ -671,18 +695,6 @@
       "Dec": 0,
       "total": 1,
       "last_scheduled": "2027-01-24"
-    },
-    {
-      "title": "Noel",
-      "all_time": 5,
-      "Jul": 0,
-      "Aug": 0,
-      "Sep": 0,
-      "Oct": 0,
-      "Nov": 0,
-      "Dec": 1,
-      "total": 1,
-      "last_scheduled": "2026-12-27"
     },
     {
       "title": "Open The Eyes Of My Heart",

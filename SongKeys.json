@@ -1,9 +1,9 @@
 {
   "title": "Songs by Key",
   "prepared_by": "Kent James",
-  "prepared_date": "2026-12-31",
+  "prepared_date": "2027-01-01",
   "footer": [],
-  "count": 344,
+  "count": 345,
   "rows": [
     {
       "title": "10,000 Reasons (Bless The Lord)",
@@ -132,7 +132,7 @@
       "keys": [
         {
           "key": "D",
-          "count": 20
+          "count": 21
         },
         {
           "key": "E",
@@ -1026,7 +1026,7 @@
       "keys": [
         {
           "key": "G",
-          "count": 19
+          "count": 20
         },
         {
           "key": "A",
@@ -1471,7 +1471,7 @@
       "keys": [
         {
           "key": "G",
-          "count": 20
+          "count": 21
         },
         {
           "key": "B",
@@ -1952,6 +1952,10 @@
           "count": 12
         },
         {
+          "key": "Ab",
+          "count": 1
+        },
+        {
           "key": "F",
           "count": 1
         }
@@ -2008,15 +2012,15 @@
       "title": "I Will Follow",
       "keys": [
         {
+          "key": "E",
+          "count": 3
+        },
+        {
           "key": "Bb",
           "count": 2
         },
         {
           "key": "C",
-          "count": 2
-        },
-        {
-          "key": "E",
           "count": 2
         }
       ]
@@ -2405,15 +2409,15 @@
       "title": "Made New",
       "keys": [
         {
+          "key": "G",
+          "count": 8
+        },
+        {
           "key": "A",
           "count": 7
         },
         {
           "key": "C",
-          "count": 7
-        },
-        {
-          "key": "G",
           "count": 7
         },
         {
@@ -3659,7 +3663,7 @@
       "keys": [
         {
           "key": "Am",
-          "count": 8
+          "count": 9
         },
         {
           "key": "Dm",
@@ -3844,7 +3848,7 @@
         },
         {
           "key": "A",
-          "count": 3
+          "count": 4
         },
         {
           "key": "D",
@@ -3997,6 +4001,15 @@
       ]
     },
     {
+      "title": "We Three Kings",
+      "keys": [
+        {
+          "key": "G",
+          "count": 1
+        }
+      ]
+    },
+    {
       "title": "We Three Kings (We're Not Lost)",
       "keys": [
         {
@@ -4125,7 +4138,7 @@
         },
         {
           "key": "Ab",
-          "count": 1
+          "count": 2
         }
       ]
     },
